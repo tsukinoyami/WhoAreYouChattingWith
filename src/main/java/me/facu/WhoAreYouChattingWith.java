@@ -2,6 +2,7 @@ package me.facu;
 
 import me.facu.listener.ChatListener;
 import me.facu.listener.JoinLeaveListener;
+import me.facu.listener.TabListListener;
 import me.facu.util.SkinsManager;
 import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.bukkit.Bukkit;
@@ -20,6 +21,7 @@ public class WhoAreYouChattingWith extends JavaPlugin {
         PluginManager pm = getServer().getPluginManager();
         pm.registerEvents(new ChatListener(skinsManager), this);
         pm.registerEvents(new JoinLeaveListener(skinsManager), this);
+        pm.registerEvents(new TabListListener(skinsManager), this);
 
         enviarBannerConsola();
     }

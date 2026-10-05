@@ -5,3 +5,7 @@ chat-heads: true
 
 # Show heads from players when they join/leave
 join-leave-heads: true
+
+# Show heads from players in TabList as in online mode (Will automatically be disabled when online)
+# Tends to be incompatible with plugins that play with the TabList.
+tablist-heads: true
