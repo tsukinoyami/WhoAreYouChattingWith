@@ -41,7 +41,7 @@ public class TabListListener implements Listener {
         }
 
         String headTarget = skinsManager.getHeadTarget(player);
-        Component tabEntry = mm.deserialize("<head:" + headTarget + ":true> <white>" + player.getName() + "</white>");
+        Component tabEntry = mm.deserialize("<head:" + headTarget + ":true><white>" + player.getName() + "</white>");
         player.playerListName(tabEntry);
     }
 }

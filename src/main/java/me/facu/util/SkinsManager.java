@@ -28,6 +28,6 @@ public class SkinsManager {
                 ex.printStackTrace();
             }
         }
-        return player.getName();
+        return player.getUniqueId().toString(); //temp, cambiar a getName(); si no funciona // al final si funciono cffff
     }
 }
